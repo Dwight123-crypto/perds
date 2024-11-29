@@ -46,15 +46,13 @@
                         </h5>
                     </div>
                     <div class="card-body">
-                        <span class="d-flex justify-content-center text-center badge bg-light text-primary">Price
-                            List</span>
+                        <span class="d-flex justify-content-center text-center badge bg-light text-primary">Price List</span>
 
                         <div class="mt-2">
                             <ul class="list-group">
                                 @foreach ($services as $service)
-                                    <li class="list-group-item d-flex justify-content-between align-items-center">
-                                        <a
-                                            href="{{ route('customer.services.bookings.create', $service) }}">{{ $service->name }}</a>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center" style="cursor: pointer" onclick="window.location.href='{{ route('customer.services.bookings.create', $service) }}'">
+                                        <a href="#">{{ $service->name }}</a>
                                         <span class="badge badge-primary badge-pill">₱{{ $service->fee }}</span>
                                     </li>
                                 @endforeach

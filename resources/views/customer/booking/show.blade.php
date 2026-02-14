@@ -1,6 +1,6 @@
 @extends('layouts.customer.app')
 
-@section('title', 'Peds | Booking History')
+@section('title', 'Perds | Booking History')
 
 @section('styles')
     <style>

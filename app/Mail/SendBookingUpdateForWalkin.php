@@ -23,8 +23,8 @@ class SendBookingUpdateForWalkin extends Mailable
 
     public function build()
     {
-        return $this->from(env('MAIL_FROM_ADDRESS'), 'Peds Barbershop')
-                    ->subject('Peds Barbershop" - Appointment Schedule')
+        return $this->from(env('MAIL_FROM_ADDRESS'), 'Perds Barbershop')
+                    ->subject('Perds Barbershop" - Appointment Schedule')
                     ->markdown('emails.send_booking_update_for_walkin', [
                         'booking' => $this->booking,
                         'url' => route('customer.bookings.index'),

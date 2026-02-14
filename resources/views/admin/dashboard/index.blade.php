@@ -6,7 +6,7 @@
 
 @section('content')
     <!-- Header -->
-    <div class="header pb-6">
+    <div class="header bg-gradient-primary pb-6 pt-5">
         <div class="container-fluid">
             <div class="header-body">
                 <!-- Start Appointments Counts -->
@@ -21,7 +21,7 @@
                                         <span class="h2 font-weight-bold mb-0">{{ $total_booking }}</span>
                                     </div>
                                     <div class="col-auto">
-                                        <div class="icon icon-shape bg-primary text-white rounded-circle shadow">
+                                        <div class="icon icon-shape bg-gradient-info text-white rounded-circle shadow">
                                             <i class="fas fa-clipboard-list"></i>
                                         </div>
                                     </div>
@@ -39,7 +39,7 @@
                                         <span class="h2 font-weight-bold mb-0">{{ $total_pending_booking }}</span>
                                     </div>
                                     <div class="col-auto">
-                                        <div class="icon icon-shape bg-primary text-white rounded-circle shadow">
+                                        <div class="icon icon-shape bg-gradient-info text-white rounded-circle shadow">
                                             <i class="fas fa-clipboard"></i>
                                         </div>
                                     </div>
@@ -99,16 +99,20 @@
         <div class="row">
             <div class="col-md-6 d-flex align-self-stretch">
                 <div class="card w-100">
-                    <div class="card-body d-flex and flex-column">
-                        <!-- Chart Monthly User-->
+                    <div class="card-header border-0">
+                        <h3 class="mb-0 font-weight-normal"><i class="fas fa-users mr-2 text-muted"></i>Monthly Users</h3>
+                    </div>
+                    <div class="card-body">
                         <canvas id="chart_monthly_users"></canvas>
                     </div>
                 </div>
             </div>
             <div class="col-md-6 d-flex align-self-stretch">
                 <div class="card w-100">
-                    <div class="card-body d-flex and flex-column">
-                        <!-- Chart Monthly Booking-->
+                    <div class="card-header border-0">
+                        <h3 class="mb-0 font-weight-normal"><i class="fas fa-calendar-check mr-2 text-muted"></i>Monthly Bookings</h3>
+                    </div>
+                    <div class="card-body">
                         <canvas id="chart_monthly_bookings"></canvas>
                     </div>
                 </div>

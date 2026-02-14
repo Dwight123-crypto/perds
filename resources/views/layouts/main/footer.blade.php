@@ -1,4 +1,4 @@
-<footer class="mt-auto bg-primary">
+<footer class="mt-auto bg-primary pt-2">
     <div class="container">
         <div class="row">
 

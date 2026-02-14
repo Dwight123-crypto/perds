@@ -14,7 +14,7 @@
                             Schedule +</a><br><br>
                         <div class="table-responsive">
                             <table class="table table-flush table-hover schedule_dt">
-                                <caption>Peds Barbershop Schedules <i class="far fa-calendar-alt ml-1"></i></caption>
+                                <caption>Perds Barbershop Schedules <i class="far fa-calendar-alt ml-1"></i></caption>
                                 <thead class="thead-light">
                                     <tr>
                                         <th>Date Time Start</th>

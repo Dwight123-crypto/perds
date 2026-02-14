@@ -6,10 +6,10 @@
 
     {{-- CONTAINER --}}
     <div class="container-fluid py-4">
-        <h2 class="font-weight-normal text-primary">
-            Appointment History <i class="fas fa-clipboard-list ml-1"></i>
-        </h2>
-        <br>
+        <div class="page-header">
+            <h2><i class="fas fa-clipboard-list mr-2"></i>Appointment History</h2>
+            <p>View your past and upcoming appointments</p>
+        </div>
 
         @include('layouts.includes.alert')
         <div class="row justify-content-center ">
@@ -19,9 +19,9 @@
                     <div class="card mb-3">
                         <div class="row g-0">
                             <div class="d-none d-md-block col-md-2">
-                                <img class="card-img-top"
+                                <img class="card-img-top h-100"
                                     src="{{ handleNullFeaturedPhoto($booking->service?->featured_photo) }}" id="show_img"
-                                    alt="image">
+                                    alt="image" style="object-fit: cover; border-radius: 12px 0 0 12px;">
                             </div>
                             <div class="col-md-10">
                                 <div class="card-body">

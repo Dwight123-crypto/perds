@@ -23,8 +23,8 @@ class SendRescheduleUpdate extends Mailable
 
     public function build()
     {
-        return $this->from(env('MAIL_FROM_ADDRESS'), 'Peds Barbershop')
-                    ->subject('Peds Barbershop - Booking Reschedule Update')
+        return $this->from(env('MAIL_FROM_ADDRESS'), 'Perds Barbershop')
+                    ->subject('Perds Barbershop - Booking Reschedule Update')
                     ->markdown('emails.send_reschedule_update', [
                         'booking' => $this->booking,
                         'old_schedule' => $this->old_schedule,

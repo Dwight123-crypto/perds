@@ -2,7 +2,7 @@
 
 @section('content')
     {{-- Section 1 --}}
-    <section class="mt-5 bg-gray">
+    <section class="mt-5" style="background: linear-gradient(135deg, #2E2E2E, #1a1a2e);">
         <div id="template-mo-zay-hero-carousel" class="carousel slide" data-ride="carousel">
             <ol class="carousel-indicators">
                 <li data-target="#template-mo-zay-hero-carousel" data-slide-to="0" class="active" aria-current="true"></li>
@@ -82,24 +82,20 @@
     <section class="bg-white py-2 py-md-5">
         <div class="container">
             <div class="row text-center pt-3">
-                <div class="col-lg-6 m-auto">
-                    <h1 class="d-md-block  font-weight-normal"> Services Offered <i class="fas fa-clipboard ml-1"></i>
-                    </h1>
+                <div class="col-lg-6 m-auto page-header text-center">
+                    <h2> Services Offered <i class="fas fa-cut ml-1"></i></h2>
                     <p>A better life starts with a beautiful haircut</p>
                 </div>
             </div>
-            <div class="row">
+            <div class="row mt-3">
                 @foreach ($services as $service)
-                    <div class="col-6 col-md-4 col-lg-3 d-flex services align-self-stretch p-4">
-                        <div class="media block-6 d-block text-center">
-                            <div>
-                                <img class="img-fluid d-block mx-auto rounded"
-                                    src="{{ handleNullFeaturedPhoto($service->featured_photo) }}" width=""
-                                    alt="service">
-                            </div>
-                            <div class="media-body p-2 mt-3">
-                                <h3 class=" font-weight-normal">{{ $service->name }}</h3>
-                                <h4 class="font-weight-normal text-muted">{{ truncateText($service->description) }}</h4>
+                    <div class="col-6 col-md-4 col-lg-3 mb-4">
+                        <div class="card service-card shadow-sm h-100">
+                            <img class="card-img-top" src="{{ handleNullFeaturedPhoto($service->featured_photo) }}" alt="{{ $service->name }}">
+                            <div class="card-body text-center">
+                                <h5 class="service-name">{{ $service->name }}</h5>
+                                <p class="service-desc">{{ truncateText($service->description) }}</p>
+                                <span class="service-price">₱{{ number_format($service->fee) }}</span>
                             </div>
                         </div>
                     </div>
@@ -150,12 +146,6 @@
                                 </div>
                             </div>
                             <div class="col-md-12">
-                                <grammarly-extension data-grammarly-shadow-root="true"
-                                    style="position: absolute; top: 0px; left: 0px; pointer-events: none;" class="cGcvT">
-                                </grammarly-extension>
-                                <grammarly-extension data-grammarly-shadow-root="true"
-                                    style="mix-blend-mode: darken; position: absolute; top: 0px; left: 0px; pointer-events: none;"
-                                    class="cGcvT"></grammarly-extension>
                                 <div class="form-group">
                                     <textarea name="" id="" cols="30" rows="7" class="form-control" placeholder="Message"
                                         spellcheck="false"></textarea>

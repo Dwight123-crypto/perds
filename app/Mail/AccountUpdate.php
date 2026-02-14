@@ -17,8 +17,8 @@ class AccountUpdate extends Mailable
    
     public function build()
     {
-        return $this->from(env('MAIL_FROM_ADDRESS'), 'Peds Barbershop')
-                    ->subject('Peds Barbershop - Account Status Update')
+        return $this->from(env('MAIL_FROM_ADDRESS'), 'Perds Barbershop')
+                    ->subject('Perds Barbershop - Account Status Update')
                     ->markdown('emails.account_update', [
                         'user' => $this->user,
                         'url' => route('auth.login'),

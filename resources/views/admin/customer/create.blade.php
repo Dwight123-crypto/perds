@@ -80,8 +80,14 @@
 
                                         <div class="form-group mb-2">
                                             <label class="form-label">Contact *</label>
-                                            <input type="number" class="form-control" min="0" name="contact"
-                                                required>
+                                            <div class="input-group">
+                                                <span class="input-group-text">+63</span>
+                                                <input type="tel" class="form-control" name="contact"
+                                                    placeholder="9659312005" maxlength="10"
+                                                    pattern="[0-9]{10}"
+                                                    oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+                                                    required>
+                                            </div>
                                         </div>
                                         <div class="form-group mb-2">
                                             <label class="form-label">Email *</label>

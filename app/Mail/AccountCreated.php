@@ -26,8 +26,8 @@ class AccountCreated extends Mailable
 
     public function build()
     {
-        return $this->from(env('MAIL_FROM_ADDRESS'), 'Peds Barbershop')
-                    ->subject('Peds Barbershop - Account Created')
+        return $this->from(env('MAIL_FROM_ADDRESS'), 'Perds Barbershop')
+                    ->subject('Perds Barbershop - Account Created')
                     ->markdown('emails.account_created', [
                         'user' => $this->user,
                         'password' => $this->password,

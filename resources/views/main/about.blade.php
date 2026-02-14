@@ -1,135 +1,78 @@
 @extends('layouts.main.app')
 
+@section('title', 'Perds Barbershop | About Us')
+
 @section('content')
 
-@section('title', 'Peds Barbershop | About Us')
+<div class="container py-5 mt-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            {{-- Hero --}}
+            <div class="text-center mb-5">
+                <img class="img-fluid mb-4" src="{{ asset('img/main/about.svg') }}" width="350" alt="About Us">
+                <div class="page-header text-center">
+                    <h2>About Perds Barbershop</h2>
+                    <p>Your go-to destination for exceptional grooming in Davao City</p>
+                </div>
+            </div>
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/svg-with-js.min.css"
-    integrity="sha512-W3ZfgmZ5g1rCPFiCbOb+tn7g7sQWOQCB1AkDqrBG1Yp3iDjY9KYFh/k1AWxrt85LX5BRazEAuv+5DV2YZwghag=="
-    crossorigin="anonymous" referrerpolicy="no-referrer" />
+            {{-- About Card --}}
+            <div class="card shadow-sm mb-4">
+                <div class="card-body p-4 p-md-5">
+                    <p class="text-muted" style="font-size: 1rem; line-height: 1.8;">
+                        Welcome to Perds Barbershop, your go-to destination for exceptional grooming services in Davao City. At
+                        Perds, we pride ourselves on providing top-notch haircuts, shaves, and grooming experiences tailored to
+                        meet the unique needs of each client. Our team of skilled barbers is dedicated to delivering precision
+                        and style, ensuring that you leave our shop looking and feeling your best. Whether you're in for a quick
+                        trim or a complete makeover, Perds Barbershop is committed to offering unparalleled service in a relaxed
+                        and welcoming environment.
+                    </p>
+                </div>
+            </div>
 
-<div class="container mt-5"><br><br>
-    <div class="row">
-        <div class="col-md-12">
-            <img class="img-fluid d-block mx-auto" src="{{ asset('img/main/about.svg') }}" width="400" alt="">
-            <h2 class="font-weight-normal">
-                <span class="text-primary font-weight-bold">Perds Barbershop</span> -
-                Welcome to Perds Barbershop, your go-to destination for exceptional grooming services in Davao City. At
-                Perds, we pride ourselves on providing top-notch haircuts, shaves, and grooming experiences tailored to
-                meet the unique needs of each client. Our team of skilled barbers is dedicated to delivering precision
-                and style, ensuring that you leave our shop looking and feeling your best. Whether you're in for a quick
-                trim or a complete makeover, Perds Barbershop is committed to offering unparalleled service in a relaxed
-                and welcoming environment.
-            </h2>
-            <h3 class="font-weight-normal">
-                Contact Us - 0922 451 3582
-                Located at, Km.7 1, San Antonio, Buhangin, Davao City, 8000 Davao del Sur
-            </h3>
+            {{-- Mission & Vision --}}
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h4 class="font-weight-bold text-primary mb-3">
+                                <i class="fas fa-bullseye mr-2"></i>Our Mission
+                            </h4>
+                            <p class="text-muted" style="line-height: 1.7;">
+                                At Perds Barbershop, our mission is to elevate the grooming experience for every client through
+                                exceptional service, skilled craftsmanship, and a commitment to creating a welcoming and inclusive
+                                atmosphere. We strive to be the premier barbershop in Davao City, where every visit is a step
+                                towards confidence and style.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h4 class="font-weight-bold text-primary mb-3">
+                                <i class="fas fa-eye mr-2"></i>Our Vision
+                            </h4>
+                            <p class="text-muted" style="line-height: 1.7;">
+                                Our vision is to become a cornerstone of the Davao City community, known for our dedication to
+                                quality, innovation, and customer satisfaction. We aim to continuously evolve with the latest trends
+                                and techniques, fostering a culture of excellence that inspires both our clients and our team.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
-            <h2 class="font-weight-normal">
-                <span class="text-primary font-weight-bold">Mission</span> - At Perds Barbershop, our mission is to
-                elevate the grooming experience for every client through exceptional service, skilled craftsmanship, and
-                a commitment to creating a welcoming and inclusive atmosphere. We strive to be the premier barbershop in
-                Davao City, where every visit is a step towards confidence and style.
-            </h2>
-            <h2 class="font-weight-normal">
-                <span class="text-primary font-weight-bold">Vision</span> - Our vision is to become a cornerstone of the
-                Davao City community, known for our dedication to quality, innovation, and customer satisfaction. We aim
-                to continuously evolve with the latest trends and techniques, fostering a culture of excellence that
-                inspires both our clients and our team.
-            </h2>
-
+            {{-- Contact Info --}}
+            <div class="card shadow-sm">
+                <div class="card-body p-4 text-center">
+                    <h5 class="font-weight-bold mb-3">Contact Us</h5>
+                    <p class="text-muted mb-1"><i class="fas fa-phone mr-2"></i>0922 451 3582</p>
+                    <p class="text-muted mb-0"><i class="fas fa-map-marker-alt mr-2"></i>Km.7 1, San Antonio, Buhangin, Davao City, 8000 Davao del Sur</p>
+                </div>
+            </div>
         </div>
     </div>
 </div>
-
-
-
-<style type="text/css">
-    body {
-        margin-top: 20px;
-    }
-
-    .py-5 {
-        padding-top: 3rem !important;
-        padding-bottom: 3rem !important;
-    }
-
-    .pt-5 {
-        padding-top: 3rem !important;
-    }
-
-    .my-5 {
-        margin-top: 3rem !important;
-        margin-bottom: 3rem !important;
-    }
-
-    .border-0 {
-        border: 0 !important;
-    }
-
-    .position-relative {
-        position: relative !important;
-    }
-
-    .shadow-lg {
-        box-shadow: 0 1rem 3rem rgb(0 0 0 / 18%) !important;
-    }
-
-    .card {
-        position: relative;
-        display: -webkit-flex;
-        display: flex;
-        -webkit-flex-direction: column;
-        flex-direction: column;
-        min-width: 0;
-        word-wrap: break-word;
-        background-color: #fff;
-        background-clip: border-box;
-        border: 1px solid rgba(0, 0, 0, 0.125);
-        border-radius: .25rem;
-    }
-
-    .member-profile {
-        top: -50px;
-        left: 0;
-    }
-
-    .text-center {
-        text-align: center !important;
-    }
-
-    .w-100 {
-        width: 100% !important;
-    }
-
-    .position-absolute {
-        position: absolute !important;
-    }
-
-    .member-profile img {
-        width: 100px;
-        height: 100px;
-    }
-
-    .rounded-circle {
-        border-radius: 50% !important;
-    }
-
-    .mx-auto {
-        margin-right: auto !important;
-        margin-left: auto !important;
-    }
-
-    .shadow-sm {
-        box-shadow: 0 0.125rem 0.25rem rgb(0 0 0 / 8%) !important;
-    }
-
-    .team-pics {
-        border: 2px solid #3490dc !important;
-    }
-</style>
-
-<script type="text/javascript"></script>
 
 @endsection

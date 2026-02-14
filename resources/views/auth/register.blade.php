@@ -10,17 +10,17 @@
                     <span class="text-primary">{{ config('app.name') }}</span>
                 </h1>
                 <p style="color: hsl(217, 10%, 50.8%)">
-                    At Perd’s Barbershop, we’re more than just a place to get a haircut – we’re a community hub where style
+                    At Perds Barbershop, we’re more than just a place to get a haircut – we’re a community hub where style
                     meets comfort. Located in the vibrant heart of Davao City, our barbershop is dedicated to providing
                     exceptional grooming services tailored to meet your unique style.
                 </p>
                 <p>
                     Join us today and experience the perfect blend of tradition and trend in grooming. We’re excited to have
-                    you as part of the Perd’s Barbershop family!
+                    you as part of the Perds Barbershop family!
 
                     Register now to stay updated on our latest offers and exclusive services.
 
-                    Welcome to Perd’s Barbershop – where Davao gets its groom on!
+                    Welcome to Perds Barbershop – where Davao gets its groom on!
                 </p>
                 <img class="img-fluid" src="{{ asset('img/auth/register.svg') }}" alt="">
             </div>
@@ -60,7 +60,7 @@
                                     </div>
                                     <div class="form-outline mb-2">
                                         <label class="form-label">Birth Date</label>
-                                        <input class="form-control" type="date" max="2012-01-01" name="birth_date">
+                                        <input class="form-control" type="date" max="{{ now()->format('Y-m-d') }}" name="birth_date">
                                     </div>
                                     <div class="form-outline mb-2">
                                         <label class="form-label">Address</label>
@@ -84,8 +84,14 @@
 
                                     <div class="form-outline mb-2">
                                         <label class="form-label">Contact</label>
-                                        <input class="form-control" type="number" min="0" name="contact"
-                                            placeholder="Ex. 09659312005" value="{{ old('contact') }}">
+                                        <div class="input-group">
+                                            <span class="input-group-text">+63</span>
+                                            <input class="form-control" type="tel" name="contact"
+                                                placeholder="9659312005" maxlength="10"
+                                                pattern="[0-9]{10}"
+                                                oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+                                                value="{{ old('contact') }}">
+                                        </div>
                                     </div>
                                     <div class="form-outline mb-2">
                                         <label class="form-label">Email</label>

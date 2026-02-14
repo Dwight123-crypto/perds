@@ -19,13 +19,13 @@ class UserSeeder extends Seeder
     {
         $users = array(
                 // generate sample admin
-                // pedsBarbershopAdmin@2024!
+                // perdsBarbershopAdmin@2024!
             [
                 'id' => 1,
                 'customer_id' => null,
                 'name' => 'Administrator',
                 'email' => 'admin@gmail.com', 
-                'password' => bcrypt('perdsBarbershopAdmin@2024!'),
+                'password' => bcrypt('test1234'),
                 'email_verified_at' => now(),
                 'is_activated' => true, 
                 'role_id' => Role::ADMIN,
@@ -35,8 +35,8 @@ class UserSeeder extends Seeder
             // generate sample customer
 
             [   
-                'id' => 3,
-                'customer_id' => 2,
+                'id' => 2,
+                'customer_id' => 1,
                 'name' => null,
                 'email' => 'joshua.david.gawat@gmail.com', 
                 'password' => bcrypt('test1234'),
@@ -47,8 +47,8 @@ class UserSeeder extends Seeder
             ],
 
             [   
-                'id' => 4,
-                'customer_id' => 3,
+                'id' => 3,
+                'customer_id' => 2,
                 'name' => null,
                 'email' => 'ajosallen@gmail.com', 
                 'password' => bcrypt('test1234'),
@@ -59,8 +59,8 @@ class UserSeeder extends Seeder
             ],
 
             [   
-                'id' => 5,
-                'customer_id' => 4,
+                'id' => 4,
+                'customer_id' => 3,
                 'name' => null,
                 'email' => 'ryuharinaa@gmail.com', 
                 'password' => bcrypt('test1234'),

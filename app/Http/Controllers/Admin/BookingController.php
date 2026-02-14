@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Admin;
 
 use App\Models\Sales;
 use App\Models\Service;
+use App\Services\PaymongoService;
 use Carbon\Carbon;
 use App\Models\User;
 use App\Models\Booking;
@@ -74,10 +75,11 @@ class BookingController extends Controller
         return to_route('admin.bookings.index')->with('success', 'Walk-in Added Successfully');
     }
 
-    public function show(Booking $booking)
-    {
+    public function show(Booking $booking, PaymongoService $paymongo_service)
+    { 
         return view('admin.booking.show', [
             'booking' => $booking->load('barber', 'service', 'schedule', 'user'),
+            'payment' => $paymongo_service->retrieveCheckoutSession($booking->checkout_id)->getData(),
             'schedules' => Schedule::where('date_time_start', '>=', Carbon::today())->get(),
         ]);
     }

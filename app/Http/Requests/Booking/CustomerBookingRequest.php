@@ -29,9 +29,9 @@ class CustomerBookingRequest extends FormRequest
             'schedule_id' => ['required'],
             'note' => ['sometimes'],
             'g-recaptcha-response' => ['required'],
-            'image' => ['required'],
-            'payment_method_id' => ['required'],
-            'reference_no' => ['required']
+            // 'image' => ['required'],
+            // 'payment_method_id' => ['required'],
+            // 'reference_no' => ['required']
         ];
     }
 
@@ -44,7 +44,6 @@ class CustomerBookingRequest extends FormRequest
             'g-recaptcha-response.required' => 'The captcha field is required.',
             'image.required' => 'The payment receipt field is required',
             'payment_method_id.required' => 'The payment method field is required',
-
         ];
     }
 }

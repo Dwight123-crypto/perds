@@ -16,6 +16,8 @@ class Booking extends Model implements HasMedia
     public const APPROVED = 1;
     public const CANCELED = 2;
 
+    public const PAID = 1;
+
     protected $fillable = [
         'user_id',
         'barber_id',
@@ -23,9 +25,13 @@ class Booking extends Model implements HasMedia
         'schedule_id',
         'payment_method_id',
         'reference_no',
+        'checkout_id',
+        'payment_intent_id',
+        'booking_id',
         'note',
         'is_online',
         'status',
+        'is_paid',
         'remark',
     ];  
 

@@ -27,7 +27,11 @@ class AppServiceProvider extends ServiceProvider
     {
         Paginator::useBootstrap();
 
-        view()->share('settings', Setting::first());
+        try {
+            view()->share('settings', Setting::first());
+        } catch (\Exception $e) {
+            view()->share('settings', null);
+        }
 
     }
 }

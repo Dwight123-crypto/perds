@@ -19,7 +19,7 @@ class CustomerSeeder extends Seeder
         $customers = array(
 
             [
-                'id' => 2,
+                'id' => 1,
                 'first_name' => 'Joshua David',
                 'middle_name' => 'M',
                 'last_name' => 'Gawat',
@@ -32,7 +32,7 @@ class CustomerSeeder extends Seeder
             ],
 
             [
-                'id' => 3,
+                'id' => 2,
                 'first_name' => 'Allen ',
                 'middle_name' => 'D',
                 'last_name' => 'Ajos',
@@ -45,7 +45,7 @@ class CustomerSeeder extends Seeder
             ],
 
             [
-                'id' => 4,
+                'id' => 3,
                 'first_name' => 'Ryu  ',
                 'middle_name' => 'D',
                 'last_name' => 'Harina',

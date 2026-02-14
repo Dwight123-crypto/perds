@@ -145,7 +145,7 @@
                                             readonly>
                                     </div>
 
-                                    <div class="form-group mb-3">
+                                    <!-- <div class="form-group mb-3">
                                         <label class="form-label">Select Payment Method *
                                             <i class="fas fa-info-circle fa-xs" data-toggle="tooltip" data-placement="right"
                                                 title="Select the payment method you used for your down payment. If you haven't decided yet, click 'View Payment Options' at the top to check the available methods from Per's Barbershop."></i>
@@ -159,14 +159,14 @@
                                                     {{ $payment_method->type }}</option>
                                             @endforeach
                                         </select>
-                                    </div>
+                                    </div> -->
 
-                                    <div class="form-group mb-3">
+                                    <!-- <div class="form-group mb-3">
                                         <label class="form-label">Reference No. *</label>
                                         <input class="form-control" type="text" name="reference_no"
                                             placeholder="Enter the reference / control no."
                                             value="{{ old('reference_no') }}" required>
-                                    </div>
+                                    </div> -->
 
 
                                     <div class="form-group mb-3">
@@ -175,10 +175,9 @@
                                             name="note">
                                     </div>
 
-
-                                    <div class="form-group mb-3">
+                                    <!-- <div class="form-group mb-3">
                                         <input class="payment_receipt" type="file" name="image">
-                                    </div>
+                                    </div> -->
 
                                     <div class="form-text">Note* To process your request, we require you to submit
                                         your a screenshot of your down payment transaction. For more info please visit our

@@ -21,9 +21,13 @@ return new class extends Migration
             $table->foreignId('schedule_id')->constrained()->cascadeOnUpdate()->cascadeOnDelete();
             $table->foreignId('payment_method_id')->nullable()->constrained()->cascadeOnUpdate()->cascadeOnDelete();
             $table->string('reference_no')->nullable();
+            $table->string('checkout_id')->nullable();
+            $table->string('payment_intent_id')->nullable();
+            $table->string('booking_id')->nullable();
             $table->mediumText('note')->nullable();
             $table->boolean('is_online')->default(true);
             $table->integer('status')->default(0);
+            $table->integer('is_payed')->default(0);
             $table->mediumText('remark')->nullable();
             $table->timestamps();
         });

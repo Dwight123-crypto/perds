@@ -78,7 +78,8 @@ Route::group(['middleware' => ['auth', 'customer'], 'prefix' => 'customer', 'as'
     Route::resource('services.bookings', BookingController::class)->only('create', 'store');
     Route::resource('bookings', BookingController::class)->only('index', 'show');
 
-
+    Route::get('payment-intents', [BookingController::class, 'payments'])->name('payment_intents.index');
+    Route::get('payment-cancelled', [BookingController::class, 'cancelled'])->name('payment_intents.cancel');
 });
 
 

@@ -14,6 +14,7 @@
         @include('layouts.includes.alert')
         <div class="row justify-content-center ">
             @forelse ($bookings as $booking)
+                @if($booking->is_paid == 1)
                 <div class="col-md-12">
                     <div class="card mb-3">
                         <div class="row g-0">
@@ -53,6 +54,7 @@
                         </div>
                     </div>
                 </div>
+                @endif
             @empty
 
                 <figure class="d-block mx-auto">

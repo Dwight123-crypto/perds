@@ -72,16 +72,15 @@
                                         @endif
                                         @if ($booking->is_online)
                                             <h4 class="mt-2 font-weight-light">Control No :
-                                                <span>{{ $booking->reference_no }}</span>
+                                                <span>{{ $payment->data->attributes->reference_number }}</span>
                                             </h4>
-                                            <h4 class="mt-2 font-weight-light">Paid Via : <span
-                                                    class="badge badge-primary p-2">{{ $booking->payment_method->type }}</span>
+                                            <h4 class="mt-2 font-weight-light">Paid Via : <span class="badge badge-primary p-2">{{ ucwords($payment->data->attributes->payment_method_used) }}</span>
                                             </h4>
                                         @endif
                                         <br>
                                     </div>
                                     {{-- Only show if booking is thru online --}}
-                                    @if ($booking->is_online)
+                                    {{-- @if ($booking->is_online)
                                         <div class="col-md-4">
                                             <figure class="d-md-block d-none">
                                                 <a class="glightbox" href="{{ $booking->payment_receipt }}">
@@ -97,7 +96,7 @@
                                             </div>
                                             <hr class="d-block d-md-none">
                                         </div>
-                                    @endif
+                                    @endif --}}
 
 
                                 </div>

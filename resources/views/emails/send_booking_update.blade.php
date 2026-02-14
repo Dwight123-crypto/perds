@@ -11,7 +11,7 @@ Service: {{ $booking->service->name }} <br>
 Barber: {{ $booking->barber->full_name }} <br>
 Customer: {{ $booking->user->customer->full_name }} <br>
 Date: {{formatDate($booking->schedule->date_time_start) }} at {{formatDate($booking->schedule->date_time_start, 'time') }} - {{formatDate($booking->schedule->date_time_end, 'time') }} <br>
-Barbershop: Ped's Barbershop <br>
+Barbershop: Perds Barbershop <br>
 Remark: {{$booking->remark ?? 'N/A'}} 
 @endcomponent
 @endif
@@ -24,7 +24,7 @@ Service: {{ $booking->service->name }} <br>
 Barber: {{ $booking->barber->full_name }} <br>
 Customer: {{ $booking->user->customer->full_name }} <br>
 Date: {{formatDate($booking->schedule->date_time_start) }} at {{formatDate($booking->schedule->date_time_start, 'time') }} - {{formatDate($booking->schedule->date_time_end, 'time') }} <br>
-Barbershop: Ped's Barbershop <br>
+Barbershop: Perds Barbershop <br>
 Remark: {{$booking->remark ?? 'N/A'}} <br>
 @endcomponent
 @endif

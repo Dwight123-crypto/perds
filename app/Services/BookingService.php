@@ -47,8 +47,8 @@ class BookingService {
         $route = route('customer.bookings.show', $booking);
 
         $message = match($booking->status) {
-            "1" => "Hi! $customer->full_name, your requested appointment schedule has been approved. Schedule: $schedule \n Barber: $barber \n For more info visit the link $route - Ped's Barbershop",
-            "2" => "Hi! $customer->full_name, unfortunately your requested appointment schedule has been declined. For more info visit the link $route - Ped's Barbershop",
+            "1" => "Hi! $customer->full_name, your requested appointment schedule has been approved. Schedule: $schedule \n Barber: $barber \n For more info visit the link $route - Perds Barbershop",
+            "2" => "Hi! $customer->full_name, unfortunately your requested appointment schedule has been declined. For more info visit the link $route - Perds Barbershop",
         };
 
         $ch = curl_init();
@@ -85,7 +85,7 @@ class BookingService {
 
         $route = route('customer.bookings.show', $booking);
 
-        $message = "Hi! $customer->full_name, your requested appointment schedule has been moved. Your new schedule $schedule. Barber: $barber \n.For more info visit the link $route - Ped's Barbershop";
+        $message = "Hi! $customer->full_name, your requested appointment schedule has been moved. Your new schedule $schedule. Barber: $barber \n.For more info visit the link $route - Perds Barbershop";
 
         $ch = curl_init();
         $parameters = array(

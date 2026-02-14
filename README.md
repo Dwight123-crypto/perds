@@ -1,4 +1,4 @@
-# Ped's Barbershop Management System
+# Perds Barbershop Management System
 
 A Laravel-based barbershop booking and management system with admin dashboard, customer booking portal, and payment integration (PayMongo).
 
@@ -58,7 +58,7 @@ cp .env.example .env
 Edit `.env` with your LocalWP settings. You can find the ports in **LocalWP > Database tab**:
 
 ```env
-APP_NAME="Ped's Barbershop"
+APP_NAME="Perds Barbershop"
 APP_ENV=local
 APP_DEBUG=true
 APP_URL=http://perds.local

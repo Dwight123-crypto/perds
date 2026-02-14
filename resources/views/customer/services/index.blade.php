@@ -1,6 +1,6 @@
 @extends('layouts.customer.app')
 
-@section('title', "Ped's Barbershop | Services")
+@section('title', "Perds Barbershop | Services")
 
 
 @section('content')
@@ -37,7 +37,7 @@
             <div class="col-md-3 d-none d-lg-block">
                 <div class="card">
                     <div class="card-header">
-                        <h2 class="text-center font-weight-normal">Ped's </h2>
+                        <h2 class="text-center font-weight-normal">Perds </h2>
                         <h5 class="text-center font-weight-normal">
                             <img class="img-fluid" width="25" src="{{ asset('img/scissors-right.png') }}"
                                 alt="">

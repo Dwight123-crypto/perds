@@ -13,12 +13,12 @@
         <div class="col-md-12">
             <img class="img-fluid d-block mx-auto" src="{{ asset('img/main/about.svg') }}" width="400" alt="">
             <h2 class="font-weight-normal">
-                <span class="text-primary font-weight-bold">Ped's Barbershop</span> -
-                Welcome to Ped's Barbershop, your go-to destination for exceptional grooming services in Davao City. At
-                Ped's, we pride ourselves on providing top-notch haircuts, shaves, and grooming experiences tailored to
+                <span class="text-primary font-weight-bold">Perds Barbershop</span> -
+                Welcome to Perds Barbershop, your go-to destination for exceptional grooming services in Davao City. At
+                Perds, we pride ourselves on providing top-notch haircuts, shaves, and grooming experiences tailored to
                 meet the unique needs of each client. Our team of skilled barbers is dedicated to delivering precision
                 and style, ensuring that you leave our shop looking and feeling your best. Whether you're in for a quick
-                trim or a complete makeover, Ped's Barbershop is committed to offering unparalleled service in a relaxed
+                trim or a complete makeover, Perds Barbershop is committed to offering unparalleled service in a relaxed
                 and welcoming environment.
             </h2>
             <h3 class="font-weight-normal">
@@ -27,7 +27,7 @@
             </h3>
 
             <h2 class="font-weight-normal">
-                <span class="text-primary font-weight-bold">Mission</span> - At Ped's Barbershop, our mission is to
+                <span class="text-primary font-weight-bold">Mission</span> - At Perds Barbershop, our mission is to
                 elevate the grooming experience for every client through exceptional service, skilled craftsmanship, and
                 a commitment to creating a welcoming and inclusive atmosphere. We strive to be the premier barbershop in
                 Davao City, where every visit is a step towards confidence and style.
